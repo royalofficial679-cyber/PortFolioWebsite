@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of M. Hammad Naveed, Python Developer and Bano Qabil CIT student.">
+    <title>M. Hammad Naveed | Python Developer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080f1e;
+            color: #fff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #101c30;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #60a5fa;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #22d3ee;
+        }
+
+        section {
+            padding: 75px 10%;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 60px);
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero p, .description {
+            color: #aab8cc;
+            margin: 15px 0;
+        }
+
+        .hero-image {
+            width: 260px;
+            height: 260px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2563eb, #22d3ee);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 85px;
+            box-shadow: 0 0 50px #2563eb55;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0891b2;
+            transform: translateY(-3px);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            color: #60a5fa;
+            margin-bottom: 35px;
+        }
+
+        .about-box {
+            background: #101c30;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #263b57;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #101c30;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263b57;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #60a5fa;
+        }
+
+        .card h3 {
+            color: #22d3ee;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #aab8cc;
+        }
+
+        .skill {
+            margin: 20px 0;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .progress {
+            background: #26364d;
+            height: 9px;
+            border-radius: 10px;
+        }
+
+        .progress span {
+            display: block;
+            background: linear-gradient(90deg, #2563eb, #22d3ee);
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        .contact {
+            text-align: center;
+            background: #101c30;
+            border-radius: 15px;
+            padding: 40px 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #101c30;
+            color: #aab8cc;
+        }
+
+        @media(max-width: 750px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                justify-content: center;
+            }
+
+            .hero-image {
+                width: 190px;
+                height: 190px;
+                font-size: 65px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">HM.</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p style="color:#22d3ee;">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>I'm <span>M. Hammad Naveed</span></h1>
+
+            <h2>Python Developer 🐍</h2>
+
+            <p>
+                I'm a Python Developer and a student of the CIT course
+                at Bano Qabil. I love programming, learning new
+                technologies and building creative solutions.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="#about" class="btn">About Me</a>
+        </div>
+
+        <div class="hero-image">🐍</div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-box">
+            <h3 style="color:#22d3ee;">Who Am I?</h3>
+
+            <p class="description">
+                My name is M. Hammad Naveed. I am an aspiring Python
+                Developer and currently studying the CIT course at
+                Bano Qabil.
+
+                I am passionate about technology, programming and
+                software development. My goal is to become a
+                professional developer and create useful applications
+                that solve real-world problems.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🐍 Python</h3>
+                <p>Python programming and coding fundamentals.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Programming</h3>
+                <p>Logical thinking and problem-solving skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌐 HTML</h3>
+                <p>Learning web development and website structure.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎨 CSS</h3>
+                <p>Learning website styling and responsive layouts.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Python Practice</h3>
+                <p>
+                    Python programming exercises and basic coding projects.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Learning Projects</h3>
+                <p>
+                    Small projects to improve my programming knowledge.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    My personal portfolio website built using HTML and CSS.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2 class="section-title">My Education</h2>
+
+        <div class="about-box">
+            <h3 style="color:#22d3ee;">Bano Qabil</h3>
+            <p class="description">
+                Currently studying the CIT course at Bano Qabil,
+                developing my IT knowledge and technical skills.
+            </p>
+            <h3 style="color:#22d3ee;">Career Goal</h3>
+            <p class="description">
+                Become a professional Python Developer and work
+                on innovative software development projects.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact">
+            <h2>Let's Work Together!</h2>
+
+            <p class="description">
+                Feel free to contact me for collaboration,
+                learning opportunities and development projects.
+            </p>
+
+            <!-- Replace with your real email -->
+            <a href="mailto:your-email@example.com" class="btn">
+                Send Me an Email
+            </a>
+
+            <!-- Replace # with your GitHub profile URL -->
+            <p style="margin-top:20px;">
+                <a href="#" style="color:#22d3ee;">GitHub Profile</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 M. Hammad Naveed.
+            All Rights Reserved.
+        </p>
+        <p>Designed with ❤️ and Python spirit 🐍</p>
+    </footer>
+
+</body>
+</html>
